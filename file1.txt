@@ -1,2 +1,3 @@
 My first git file
-Feature change
+Hello from conflict branch
+
