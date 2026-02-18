@@ -1,7 +1,5 @@
 My first git file
-<<<<<<< HEAD
 Hello from master branch
-=======
 Hello from conflict branch
->>>>>>> conflict-branch
+
 
