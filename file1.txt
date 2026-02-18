@@ -1,5 +1,7 @@
 My first git file
 Hello from master branch
 Hello from conflict branch
+Edited locally after push
+
 
 
